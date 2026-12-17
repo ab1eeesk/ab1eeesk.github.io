@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象视频传媒_品牌影像制作机构_短视频拍摄与企业宣传片</title>
+<meta name="description" content="大象视频传媒是一家专注品牌影像制作的传媒机构，提供宣传片拍摄、短视频内容、直播执行与品牌视觉全案，服务企业品牌成长。">
+<meta name="keywords" content="大象视频传媒,视频制作,宣传片拍摄,短视频拍摄,品牌影像,企业宣传片,传媒机构">
+<meta name="author" content="大象视频传媒">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2F3F'/%3E%3Cpath d='M20 44c3-14 8-24 15-24 6 0 9 4 9 9 0 6-4 9-9 9-3 0-5-1-6-3-1 4-1 7 0 9z' fill='%23E8A33D'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0F2F3F;
+  --ink-2:#1C4A5E;
+  --teal:#0E7C86;
+  --teal-soft:#E4F2F3;
+  --gold:#E8A33D;
+  --gold-soft:#FCF2E2;
+  --bg:#F7FAFB;
+  --surface:#FFFFFF;
+  --line:#DDE7EA;
+  --text:#1B2A31;
+  --muted:#5B7280;
+  --shadow:0 10px 30px rgba(15,47,63,.08);
+  --shadow-lg:0 20px 50px rgba(15,47,63,.16);
+  --radius:16px;
+  --maxw:1180px;
+  --fs-h1:clamp(2rem,4.6vw,3.6rem);
+  --fs-h2:clamp(1.5rem,2.6vw,2.2rem);
+  --fs-body:clamp(.95rem,1.1vw,1.05rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.85;
+  font-size:var(--fs-body);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+h2{font-size:var(--fs-h2)}
+p{margin:0 0 1em}
+ul{padding-left:1.1em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--ink);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--ink),var(--teal));
+  display:grid;place-items:center;
+}
+.logo-mark svg{width:24px;height:24px}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:2px}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{font-weight:600;color:var(--ink-2);padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.2s}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--teal);border-bottom-color:var(--gold)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 500px at 88% -10%,rgba(232,163,61,.20),transparent 60%),
+    radial-gradient(700px 500px at 0% 110%,rgba(14,124,134,.20),transparent 60%),
+    linear-gradient(160deg,#0F2F3F 0%,#14404F 55%,#0E5B63 100%);
+  color:#EAF4F6;
+  padding:clamp(3rem,7vw,5.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:var(--fs-h1);color:#fff;letter-spacing:1px;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero-lead{font-size:1.06em;color:#CFE4E8;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-size:.98rem;
+}
+.btn-primary{background:var(--gold);color:#231602}
+.btn-primary:hover,.btn-primary:focus-visible{background:#F5B957;transform:translateY(-2px);box-shadow:0 12px 24px rgba(232,163,61,.35)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:30rem}
+.hero-stats b{display:block;font-size:1.75rem;color:var(--gold);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#B9D3D8}
+.hero-visual{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.16);
+  box-shadow:var(--shadow-lg);position:relative;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(15,47,63,.82);border:1px solid rgba(255,255,255,.2);
+  color:#EAF4F6;font-size:.78rem;padding:.5rem .85rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* sections */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.sec-head{max-width:44em;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:3px;
+  color:var(--teal);background:var(--teal-soft);padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.sec-head p{color:var(--muted);margin-bottom:0}
+
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.25s;position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:3px;background:linear-gradient(90deg,var(--teal),var(--gold));
+  transform:scaleX(0);transform-origin:left;transition:transform .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#C6DEE1}
+.card:hover::after{transform:scaleX(1)}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--gold-soft);color:#8A5B14;font-weight:800;margin-bottom:.9rem;
+}
+.card h3{font-size:1.12rem;margin-bottom:.4rem}
+.card p{color:var(--muted);margin:0;font-size:.95em}
+
+/* filter + projects */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.tag-filter{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:var(--surface);border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--teal);color:var(--teal)}
+.tag[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search-box{position:relative;flex:1 1 220px;max-width:320px}
+.search-box input{
+  width:100%;padding:.6rem 2.4rem .6rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);font-size:.92rem;color:var(--text);
+}
+.search-box input:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(14,124,134,.15)}
+.search-box svg{position:absolute;right:.85rem;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--muted)}
+.filter-note{font-size:.86rem;color:var(--muted);margin:-.6rem 0 1.2rem;min-height:1.4em}
+
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.project{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;
+}
+.project:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.project .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#DCE9EB}
+.project .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.project:hover .thumb img{transform:scale(1.06)}
+.project .chip{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,47,63,.82);color:#fff;
+  font-size:.72rem;padding:.22rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.project-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.project-body h3{font-size:1.05rem;margin:0}
+.project-body p{color:var(--muted);font-size:.9em;margin:0}
+.project-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;font-weight:700;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  padding:.34rem .75rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--teal);color:var(--teal)}
+.like-btn[aria-pressed="true"]{background:#FDE8E8;border-color:#E58B8B;color:#B23434}
+.fav-btn[aria-pressed="true"]{background:var(--gold-soft);border-color:var(--gold);color:#8A5B14}
+.copy-btn{margin-left:auto;font-size:.8rem;color:var(--muted);background:none;border:none;cursor:pointer;text-decoration:underline}
+.copy-btn:hover{color:var(--teal)}
+
+/* about + process */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.about-visual{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.about-visual img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.about-text h2{margin-bottom:.7em}
+.about-text p{color:#39505B}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2rem;margin-top:2.4rem;counter-reset:step}
+.step{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-weight:900;font-size:1.4rem;color:var(--gold);display:block;margin-bottom:.35rem;
+}
+.step h4{margin:0 0 .3rem;font-size:1rem}
+.step p{margin:0;font-size:.88em;color:var(--muted)}
+
+/* news */
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.news-item{
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--teal);
+  border-radius:12px;padding:1.3rem 1.4rem;transition:.25s;
+}
+.news-item:hover{border-left-color:var(--gold);box-shadow:var(--shadow);transform:translateY(-4px)}
+.news-item time{font-size:.78rem;color:var(--teal);font-weight:700;letter-spacing:.5px}
+.news-item h3{font-size:1.02rem;margin:.35rem 0 .45rem}
+.news-item p{margin:0;font-size:.9em;color:var(--muted)}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--teal);transition:transform .25s;flex:0 0 auto}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--muted);font-size:.93em}
+.faq-a.open{max-height:420px;padding:0 1.2rem 1.1rem}
+.faq-q:hover{color:var(--teal)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--ink),#0E5B63);
+  border-radius:24px;padding:clamp(2rem,5vw,3.2rem);color:#EAF4F6;
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:.5em}
+.cta-band p{color:#C3DCE1;margin:0}
+.cta-band .btn-primary{justify-self:end}
+.btn-copy-link{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);color:#fff;
+  padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.4rem;margin-top:.9rem;
+}
+.btn-copy-link:hover{background:rgba(255,255,255,.22)}
+
+/* footer */
+footer{background:#0B242F;color:#A9C6CD;padding:3rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer p{font-size:.88em;line-height:1.8;color:#9FBDC5}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9em}
+footer li{margin-bottom:.5rem}
+footer a:hover{color:var(--gold)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83em;color:#7FA0A9;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--teal);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--ink)}
+
+/* dialogs */
+dialog{
+  border:none;border-radius:18px;padding:0;max-width:min(92vw,520px);width:100%;
+  box-shadow:var(--shadow-lg);color:var(--text);
+}
+dialog::backdrop{background:rgba(11,36,47,.55);backdrop-filter:blur(3px)}
+.dlg-head{padding:1.3rem 1.5rem .6rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.dlg-head h3{margin:0;font-size:1.15rem}
+.dlg-close{background:var(--bg);border:1px solid var(--line);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;flex:0 0 auto}
+.dlg-close:hover{background:var(--teal-soft);border-color:var(--teal)}
+.dlg-body{padding:.3rem 1.5rem 1.5rem;font-size:.94em;color:#3D555F}
+.dlg-body p{margin:0 0 .8em}
+.form-row{margin-bottom:.9rem}
+.form-row label{display:block;font-size:.85rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.form-row input,.form-row textarea,.form-row select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;color:var(--text);background:var(--surface);
+}
+.form-row textarea{min-height:96px;resize:vertical}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{
+  outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,124,134,.15);
+}
+.dlg-submit{width:100%;justify-content:center}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .about-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-band .btn-primary{justify-self:start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 5vw 1.2rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .hero-stats b{font-size:1.35rem}
+  .footer-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.6rem}
+  .toolbar{margin-bottom:1rem}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center}
+  .hero-stats{grid-template-columns:1fr;text-align:left}
+  .hero-stats span{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="大象视频传媒 首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none"><path d="M18 48c4-18 11-30 21-30 7 0 11 5 11 11 0 8-6 12-12 12-4 0-7-2-8-5-1 5-2 9-2 12z" fill="#E8A33D"/><circle cx="44" cy="24" r="2.4" fill="#0F2F3F"/></svg>
+      </span>
+      <span>大象视频传媒<small>MEDIA &amp; FILM</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">核心业务</a></li>
+        <li><a href="#works">案例作品</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>用影像讲好品牌故事，塑造<em>大象视频传媒</em>的品牌记忆</h1>
+        <p class="hero-lead">大象视频传媒专注品牌影像制作与内容传播，业务覆盖企业宣传片、短视频拍摄、品牌纪录片、直播执行与视觉全案。从脚本创意到后期调色，我们以工业级制作标准，把每一次拍摄做成品牌资产。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约项目沟通</a>
+          <a class="btn btn-ghost" href="#works">浏览案例作品</a>
+        </div>
+        <div class="hero-stats" aria-label="品牌数据">
+          <div><b>12年</b><span>影像制作经验</span></div>
+          <div><b>680+</b><span>完成项目数量</span></div>
+          <div><b>40+</b><span>行业服务领域</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="大象视频传媒摄影棚内景，摄影机与灯光设备正在为品牌宣传片拍摄布光" width="1000" height="750" loading="eager">
+        <figcaption class="hero-badge">摄影棚 · 品牌宣传片拍摄现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CORE SERVICES</span>
+        <h2>大象视频传媒的核心业务</h2>
+        <p>我们坚持“策略先行、内容为王、制作精良”的方法论，为不同规模的企业提供可落地的影像方案，让宣传片与短视频真正承担起品牌沟通与商业转化的任务。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">宣</div>
+          <h3>企业宣传片拍摄</h3>
+          <p>面向制造业、科技企业与园区机构的形象片、产品片与招商片。团队提供策划提案、分镜脚本、现场拍摄与后期包装的完整服务，让企业实力以影像方式被看见。</p>
+        </article>
+        <article class="card">
+          <div class="ico">短</div>
+          <h3>短视频内容制作</h3>
+          <p>围绕平台节奏打造竖屏短视频，包含选题脚本、达人式表达与剪辑节奏设计，适用于品牌账号日常更新、新品发布与门店引流等多种场景。</p>
+        </article>
+        <article class="card">
+          <div class="ico">纪</div>
+          <h3>品牌纪录片</h3>
+          <p>以真实人物与时间跨度为核心的纪实影像，记录创业者、工匠与技术研发者的日常，用叙事深度建立品牌的信任感与温度。</p>
+        </article>
+        <article class="card">
+          <div class="ico">播</div>
+          <h3>活动直播执行</h3>
+          <p>提供多机位导播、讯道切换、字幕包装与推流保障，覆盖发布会、峰会论坛与行业展会等现场，确保线上观众获得接近现场的观看体验。</p>
+        </article>
+        <article class="card">
+          <div class="ico">拍</div>
+          <h3>商业摄影与视觉</h3>
+          <p>产品静物、空间摄影与企业人物肖像同步交付，统一色调与构图语言，形成可长期复用的品牌视觉素材库，减少重复拍摄成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico">全</div>
+          <h3>品牌视觉全案</h3>
+          <p>从品牌调性梳理到影像规范制定，帮助企业在多渠道保持一致的影像风格，配合投放策略完成从内容生产到传播落地的闭环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SELECTED WORKS</span>
+        <h2>案例作品：看得见的制作细节</h2>
+        <p>以下为近年部分代表项目，支持按类型筛选与关键词搜索。每个案例都保留了拍摄阶段的思路与执行信息，便于了解大象视频传媒的工作方式。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tag-filter" role="group" aria-label="案例类型筛选">
+          <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="宣传片" aria-pressed="false">宣传片</button>
+          <button class="tag" data-tag="短视频" aria-pressed="false">短视频</button>
+          <button class="tag" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="tag" data-tag="直播" aria-pressed="false">直播</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="caseSearch" placeholder="搜索案例关键词" aria-label="搜索案例关键词">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 个案例</p>
+
+      <div class="projects" id="projectList">
+        <article class="project" data-tags="宣传片" data-keywords="智能制造 工厂 招商宣传片 园区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70" alt="大象视频传媒为智能制造企业拍摄的园区宣传片现场，航拍机械臂生产线" width="800" height="500" loading="lazy">
+            <span class="chip">宣传片</span>
+          </div>
+          <div class="project-body">
+            <h3>智能制造园区形象片</h3>
+            <p>以工业质感色调贯穿全片，航拍与微距镜头交替呈现生产线细节，配合工程师访谈建立技术可信度。</p>
+            <div class="project-meta">
+              <button class="like-btn" aria-pressed="false" data-base="128">♥ <span>128</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-copy="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tags="短视频" data-keywords="新茶饮 门店 竖屏 节奏 探店">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=70" alt="大象视频传媒拍摄新茶饮品牌竖屏短视频，门店吧台制作过程特写" width="800" height="500" loading="lazy">
+            <span class="chip">短视频</span>
+          </div>
+          <div class="project-body">
+            <h3>新茶饮品牌竖屏系列</h3>
+            <p>围绕一杯饮品的三十秒，以强节奏卡点与手部特写呈现制作过程，适配平台自然流量的观看习惯。</p>
+            <div class="project-meta">
+              <button class="like-btn" aria-pressed="false" data-base="86">♥ <span>86</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-copy="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tags="纪录片" data-keywords="手作 匠人 工艺 纪录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="大象视频传媒品牌纪录片项目，匠人在工作台前打磨木质作品的近景" width="800" height="500" loading="lazy">
+            <span class="chip">纪录片</span>
+          </div>
+          <div class="project-body">
+            <h3>匠人手上的一年</h3>
+            <p>跟拍四位手作匠人十二个月，用自然光与同期声保留真实作息，让工艺的分量在细节中自然浮现。</p>
+            <div class="project-meta">
+              <button class="like-btn" aria-pressed="false" data-base="204">♥ <span>204</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-copy="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tags="直播" data-keywords="峰会 发布会 多机位 导播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=70" alt="大象视频传媒承接行业峰会直播，多机位摄制组在会场后方进行导播" width="800" height="500" loading="lazy">
+            <span class="chip">直播</span>
+          </div>
+          <div class="project-body">
+            <h3>行业峰会多机位直播</h3>
+            <p>六机位覆盖主舞台与嘉宾区，现场导播配合实时字幕与回放，保障三小时直播稳定输出。</p>
+            <div class="project-meta">
+              <button class="like-btn" aria-pressed="false" data-base="73">♥ <span>73</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-copy="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tags="宣传片" data-keywords="科技企业 产品发布 视觉包装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70" alt="大象视频传媒科技企业产品片拍摄，数据可视化与产品界面在屏幕上呈现" width="800" height="500" loading="lazy">
+            <span class="chip">宣传片</span>
+          </div>
+          <div class="project-body">
+            <h3>科技企业产品发布片</h3>
+            <p>以界面动效与三维演示为视觉骨架，穿插真实使用场景，把抽象的技术能力转化为可感知的体验。</p>
+            <div class="project-meta">
+              <button class="like-btn" aria-pressed="false" data-base="156">♥ <span>156</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-copy="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tags="短视频" data-keywords="知识 IP 账号 口播 脚本">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=70" alt="大象视频传媒为知识类账号拍摄口播短视频，主持人在环形灯前讲解内容" width="800" height="500" loading="lazy">
+            <span class="chip">短视频</span>
+          </div>
+          <div class="project-body">
+            <h3>知识 IP 口播内容线</h3>
+            <p>从选题拆解到逐句脚本优化，统一灯光与背景语言，帮助账号在三个月内形成稳定的表达气质。</p>
+            <div class="project-meta">
+              <button class="like-btn" aria-pressed="false" data-base="97">♥ <span>97</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" data-copy="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <figure class="about-visual">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="大象视频传媒后期制作团队在调色台前讨论宣传片成片效果" width="900" height="720" loading="lazy">
+      </figure>
+      <div class="about-text">
+        <span class="eyebrow">ABOUT US</span>
+        <h2>一支懂内容、也懂商业的影像团队</h2>
+        <p>大象视频传媒成立于城市创意园区，团队由导演、摄影师、剪辑师、调色师与制片人组成，长期服务于制造业、科技、消费与文旅行业。我们相信影像不是一次性的物料，而是能被反复使用的品牌资产。</p>
+        <p>在项目启动阶段，团队会先与客户一起明确传播目标与受众画像，再决定叙事结构与视觉风格，避免“拍了好看但说不清”的常见问题。制作过程中，我们坚持脚本确认、分镜评审与粗剪回看三个关键节点，让每一次修改都有依据。</p>
+        <p>对于预算有限的成长型企业，大象视频传媒提供模块化方案：可以先从低成本的形象短片起步，逐步扩展为包含纪录片、短视频与直播的完整内容体系。这种循序渐进的合作方式，也让品牌影像成为可持续投入的长期工作。</p>
+      </div>
+    </div>
+
+    <div class="wrap" id="process">
+      <div class="sec-head" style="margin-top:3rem">
+        <span class="eyebrow">WORKFLOW</span>
+        <h2>从需求到成片的四个制作阶段</h2>
+        <p>清晰的流程能减少反复沟通的成本。以下阶段在大象视频传媒的多数项目中都会完整执行，客户可全程参与关键决策。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h4>策略沟通</h4>
+          <p>梳理品牌定位与传播目标，确认受众、场景与预算区间，形成项目简报。</p>
+        </div>
+        <div class="step">
+          <h4>创意脚本</h4>
+          <p>输出创意方向与分镜脚本，给出视觉参考与影调说明，双方明确后再进入拍摄。</p>
+        </div>
+        <div class="step">
+          <h4>现场拍摄</h4>
+          <p>制片统筹场地、设备与人员，导演现场把控表演与镜头语言，保证素材可用率。</p>
+        </div>
+        <div class="step">
+          <h4>后期交付</h4>
+          <p>粗剪确认、精剪调色、声音设计与包装输出，同时交付多平台适配版本。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">INSIGHTS</span>
+        <h2>行业观察与内容趋势</h2>
+        <p>影像行业的技术与平台规则变化很快。我们持续记录项目中的实践与判断，分享给正在筹备品牌影像的企业与同行参考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>横屏与竖屏的取舍：宣传片如何适配多终端</h3>
+          <p>同一套素材在会议室横屏与手机竖屏下的观感差异明显。建议在拍摄阶段就预留安全构图，后期分别输出横竖两个版本，而不是简单裁切。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <h3>短剧化叙事正在影响企业内容表达</h3>
+          <p>越来越多的品牌开始用连续短剧的方式讲述产品使用场景。人物关系与冲突能让观众停留更久，但需要与品牌调性保持克制的一致性。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-09">2026年9月9日</time>
+          <h3>现场直播的稳定性往往取决于最不起眼的环节</h3>
+          <p>多机位导播之外，供电、网络备份与音频走线常常决定直播成败。大象视频传媒在每次直播前都会完成两轮完整彩排。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-08-14">2026年8月14日</time>
+          <h3>企业影像素材库：降低长期内容成本的方式</h3>
+          <p>把拍摄形成的产品、人物与空间素材分类归档，后续新渠道复用时可节省大量成本，这也是许多企业容易忽略的部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于大象视频传媒的常见问题</h2>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一条企业宣传片通常需要多久周期？</button>
+        <div class="faq-a"><p>从确认脚本到交付成片，常规形象片大约需要四到六周；包含大型实景、航拍或多人团队的项目会相应延长。拍摄日通常集中在一至两天，后期修改会预留两轮。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">预算有限的初创企业可以合作吗？</button>
+        <div class="faq-a"><p>可以。大象视频传媒会根据传播目标拆解必要镜头，去除不影响表达的元素，用单机位加精准脚本控制成本。我们更建议先完成一条核心形象片，再逐步扩展内容线。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄时企业需要准备哪些配合事项？</button>
+        <div class="faq-a"><p>需要确认场地、接待人员与出镜人员时间，提前整理待展示的设备或产品，并保证拍摄区域整洁。涉及访谈的嘉宾建议提前熟悉提问方向，但无需背诵台词。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">短视频一次拍摄可以产出一条以上内容吗？</button>
+        <div class="faq-a"><p>可以。在拍摄日合理规划场景与换装，同一次现场能够完成三到五条竖屏短视频，配合统一灯光与收音，大幅摊薄单条内容的制作成本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成片版权与素材归属如何处理？</button>
+        <div class="faq-a"><p>项目交付后，成片使用权归客户所有，可用于宣传、投放与展示等商业用途。原始拍摄素材按合同约定处理，大象视频传媒会为客户保留归档，方便后续二次剪辑。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>让下一支片子，成为品牌的长期资产</h2>
+          <p>告诉我们你的行业、传播目标与大致预算，大象视频传媒会在一个工作日内给出初步方向与制作建议。也可以先提交需求，我们安排一次线上沟通。</p>
+          <button class="btn-copy-link" id="copyLinkTop">🔗 复制本站链接</button>
+        </div>
+        <button class="btn btn-primary" id="openContact">提交项目需求</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>大象视频传媒</h4>
+        <p>专注品牌影像制作与内容传播的传媒机构，业务涵盖企业宣传片、短视频拍摄、品牌纪录片、活动直播与视觉全案，陪伴品牌完成每一阶段的表达升级。</p>
+      </div>
+      <div>
+        <h4>业务导航</h4>
+        <ul>
+          <li><a href="#services">企业宣传片拍摄</a></li>
+          <li><a href="#services">短视频内容制作</a></li>
+          <li><a href="#services">品牌纪录片</a></li>
+          <li><a href="#services">活动直播执行</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#about">关于大象视频传媒</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#news">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作联系</h4>
+        <ul>
+          <li>创意园区 B 座影像中心</li>
+          <li>商务合作：cooperation@example.com</li>
+          <li>工作时间：周一至周五 09:30–18:30</li>
+          <li><a href="#contact">预约项目沟通</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大象视频传媒 版权所有</span>
+      <span>关键词：大象视频传媒 · 品牌影像制作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="contactDialog" aria-labelledby="contactTitle">
+  <div class="dlg-head">
+    <h3 id="contactTitle">提交项目需求</h3>
+    <button class="dlg-close" id="closeContact" aria-label="关闭弹窗">✕</button>
+  </div>
+  <form class="dlg-body" id="contactForm" novalidate>
+    <div class="form-row">
+      <label for="cName">联系人</label>
+      <input id="cName" name="name" type="text" placeholder="请输入您的称呼" required>
+    </div>
+    <div class="form-row">
+      <label for="cType">项目类型</label>
+      <select id="cType" name="type">
+        <option>企业宣传片拍摄</option>
+        <option>短视频内容制作</option>
+        <option>品牌纪录片</option>
+        <option>活动直播执行</option>
+        <option>品牌视觉全案</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="cDesc">需求描述</label>
+      <textarea id="cDesc" name="desc" placeholder="简单描述行业、传播目标与大致预算区间"></textarea>
+    </div>
+    <button class="btn btn-primary dlg-submit" type="submit">发送需求</button>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById("toast");
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2000);
+  }
+
+  /* 案例筛选 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll(".tag"));
+  var projects = Array.prototype.slice.call(document.querySelectorAll("#projectList .project"));
+  var filterNote = document.getElementById("filterNote");
+  var searchInput = document.getElementById("caseSearch");
+  var activeTag = "all";
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    projects.forEach(function(p){
+      var tagOk = activeTag === "all" || p.getAttribute("data-tags").indexOf(activeTag) !== -1;
+      var kw = (p.getAttribute("data-keywords") + " " + p.textContent).toLowerCase();
+      var qOk = !q || kw.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    var label = activeTag === "all" ? "全部" : activeTag;
+    filterNote.textContent = "当前显示 " + visible + " 个案例（分类：" + label + (q ? "，搜索：" + q : "") + "）";
+    if(visible === 0){
+      filterNote.textContent = "没有找到匹配的案例，试试其他关键词或切换到“全部”。";
+    }
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      tags.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      activeTag = btn.getAttribute("data-tag");
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input", applyFilter);
+
+  /* 点赞与收藏 */
+  document.getElementById("projectList").addEventListener("click", function(e){
+    var like = e.target.closest(".like-btn");
+    if(like){
+      var num = like.querySelector("span");
+      var base = parseInt(like.getAttribute("data-base"),10);
+      var on = like.getAttribute("aria-pressed") === "true";
+      like.setAttribute("aria-pressed", on ? "false" : "true");
+      num.textContent = on ? base : base + 1;
+      showToast(on ? "已取消点赞" : "感谢点赞支持");
+      return;
+    }
+    var fav = e.target.closest(".fav-btn");
+    if(fav){
+      var fOn = fav.getAttribute("aria-pressed") === "true";
+      fav.setAttribute("aria-pressed", fOn ? "false" : "true");
+      fav.textContent = fOn ? "☆ 收藏" : "★ 已收藏";
+      showToast(fOn ? "已取消收藏" : "已加入收藏");
+      return;
+    }
+    var copy = e.target.closest(".copy-btn");
+    if(copy){
+      copyLink(copy.getAttribute("data-copy"));
+    }
+  });
+
+  /* 复制链接 */
+  function copyLink(hash){
+    var url = location.origin + location.pathname + (hash || "");
+    function done(){ showToast("案例链接已复制"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = url; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); done(); }catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById("copyLinkTop").addEventListener("click", function(){
+    copyLink("#top");
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll(".faq-q")).forEach(function(q){
+    q.addEventListener("click", function(){
+      var expanded = q.getAttribute("aria-expanded") === "true";
+      q.setAttribute("aria-expanded", expanded ? "false" : "true");
+      var panel = q.nextElementSibling;
+      panel.classList.toggle("open", !expanded);
+    });
+  });
+
+  /* 联系弹窗 */
+  var dialog = document.getElementById("contactDialog");
+  var openBtn = document.getElementById("openContact");
+  var closeBtn = document.getElementById("closeContact");
+  var form = document.getElementById("contactForm");
+  openBtn.addEventListener("click", function(){
+    if(typeof dialog.showModal === "function"){ dialog.showModal(); } else { dialog.setAttribute("open",""); }
+  });
+  closeBtn.addEventListener("click", function(){
+    if(typeof dialog.close === "function"){ dialog.close(); } else { dialog.removeAttribute("open"); }
+  });
+  dialog.addEventListener("click", function(e){
+    if(e.target === dialog){ dialog.close(); }
+  });
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("cName").value.trim();
+    if(!name){
+      showToast("请先填写联系人姓名");
+      document.getElementById("cName").focus();
+      return;
+    }
+    form.reset();
+    dialog.close();
+    showToast("需求已提交，大象视频传媒将尽快与您联系");
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 500){ toTop.classList.add("show"); } else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大象视频传媒",
+  "alternateName": "大象视频传媒品牌影像制作机构",
+  "url": "https://www.example.com/",
+  "description": "大象视频传媒是一家专注品牌影像制作的传媒机构，提供企业宣传片拍摄、短视频内容制作、品牌纪录片与活动直播执行服务。",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["企业宣传片", "短视频拍摄", "品牌纪录片", "活动直播", "品牌视觉全案"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "商务合作",
+    "email": "cooperation@example.com",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+</body>
+</html>
